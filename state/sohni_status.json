@@ -1,17 +1,16 @@
 {
   "show": "sohni",
   "status": "success",
-  "date_ist": "2026-12-01",
-  "timestamp_ist": "2026-12-01 00:16:59 IST",
-  "source_video_id": "HRY0KrgOWn4",
-  "source_episode": "49",
-  "target_episode": "51",
-  "youtube_video_id": "YlkUkzdKmrg",
-  "facebook_video_id": "1029357776109695",
-  "instagram_media_id": "18122396669072807",
-  "gdrive_file_id": "1751ypbOzgJE_DT88-NicSzkEtEAHXUp1",
-  "scheduled_slot_ist": "2026-12-01 11:00 AM IST",
+  "date_ist": "2026-12-02",
+  "timestamp_ist": "2026-12-02 00:18:23 IST",
+  "source_video_id": "yfczvUnsSts",
+  "source_episode": "50",
+  "target_episode": "52",
+  "youtube_video_id": "rFhBumVjzDs",
+  "facebook_video_id": "1775116196902653",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1rw4InDd8qhBJ-uL4bsQvEkg6gCnAucbU",
+  "scheduled_slot_ist": "2026-12-02 11:00 AM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
