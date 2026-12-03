@@ -1,17 +1,16 @@
 {
   "show": "patibrahma",
   "status": "success",
-  "date_ist": "2026-12-03",
-  "timestamp_ist": "2026-12-03 00:16:05 IST",
-  "source_video_id": "iSlETYQGPmk",
-  "source_episode": "483",
-  "target_episode": "485",
-  "youtube_video_id": "MyYr_s71Fbs",
-  "facebook_video_id": "1949180086064288",
-  "instagram_media_id": "17993354556097417",
-  "gdrive_file_id": "12xwS6nTVhCj1e0KNSPoPhDby9CHzuShh",
-  "scheduled_slot_ist": "2026-12-03 03:00 PM IST",
+  "date_ist": "2026-12-04",
+  "timestamp_ist": "2026-12-04 00:35:09 IST",
+  "source_video_id": "b3Dj1J5A3J4",
+  "source_episode": "484",
+  "target_episode": "486",
+  "youtube_video_id": "65hk-6LfI0U",
+  "facebook_video_id": "3020496228311995",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1azwZz5AtQxMRT38-XcngKmOaISxe6hPx",
+  "scheduled_slot_ist": "2026-12-04 03:00 PM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
