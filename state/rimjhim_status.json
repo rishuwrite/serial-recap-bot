@@ -1,17 +1,16 @@
 {
   "show": "rimjhim",
   "status": "success",
-  "date_ist": "2026-12-04",
-  "timestamp_ist": "2026-12-04 00:20:13 IST",
-  "source_video_id": "fFEaoCZW_r0",
-  "source_episode": "414",
-  "target_episode": "416",
-  "youtube_video_id": "TmtKUC44bHY",
-  "facebook_video_id": "4702537266702657",
-  "instagram_media_id": "18134268256887588",
-  "gdrive_file_id": "1ovVQZH4HqybrAt7wBEoXqYHgup_pbroG",
-  "scheduled_slot_ist": "2026-12-04 12:00 PM IST",
+  "date_ist": "2026-12-05",
+  "timestamp_ist": "2026-12-05 00:23:24 IST",
+  "source_video_id": "l4vFCVAoWYw",
+  "source_episode": "415",
+  "target_episode": "417",
+  "youtube_video_id": "RvULK3U12GU",
+  "facebook_video_id": "1868306821028412",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1ZRnVTULUmhUSXFeW9kA8ZgRSipjUQpL3",
+  "scheduled_slot_ist": "2026-12-05 12:00 PM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
