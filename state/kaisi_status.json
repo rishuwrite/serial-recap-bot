@@ -1,17 +1,16 @@
 {
   "show": "kaisi",
   "status": "success",
-  "date_ist": "2026-12-04",
-  "timestamp_ist": "2026-12-04 00:18:21 IST",
-  "source_video_id": "wZZsFl4RYZs",
-  "source_episode": "130",
-  "target_episode": "132",
-  "youtube_video_id": "MAQgbBOzJ9w",
-  "facebook_video_id": "2181432262737000",
-  "instagram_media_id": "17956853952341940",
-  "gdrive_file_id": "1s0ZLwfk9hsPVQ5Ods4koO7SM4L1KKFYl",
-  "scheduled_slot_ist": "2026-12-04 09:00 AM IST",
+  "date_ist": "2026-12-05",
+  "timestamp_ist": "2026-12-05 00:19:51 IST",
+  "source_video_id": "I-vEzUhwFfI",
+  "source_episode": "131",
+  "target_episode": "133",
+  "youtube_video_id": "ArPSdo6Kjkk",
+  "facebook_video_id": "2046863955831725",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1CbnVdGNAx6WJK1SB7Lo6vfDywuTKgsoa",
+  "scheduled_slot_ist": "2026-12-05 09:00 AM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
