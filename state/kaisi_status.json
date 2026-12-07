@@ -1,16 +1,16 @@
 {
   "show": "kaisi",
-  "status": "no_new_episode",
-  "date_ist": "2026-12-07",
-  "timestamp_ist": "2026-12-07 00:07:02 IST",
-  "source_video_id": "",
-  "source_episode": "",
-  "target_episode": "",
+  "status": "failed",
+  "date_ist": "2026-12-08",
+  "timestamp_ist": "2026-12-08 00:18:38 IST",
+  "source_video_id": "ms3k8Y91Vtg",
+  "source_episode": "133",
+  "target_episode": "135",
   "youtube_video_id": "",
   "facebook_video_id": "",
   "instagram_media_id": "",
   "gdrive_file_id": "",
   "scheduled_slot_ist": "",
-  "error": "",
-  "log_tail": "== Kaisi Teri Dillagi | slot=09:00 IST | test=False | upload=True | publish_now=False | vertical_reel=True ==\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 150\n   no new unseen full episode for this show right now\n"
+  "error": "AttributeError: 'list' object has no attribute 'get'",
+  "log_tail": "== Kaisi Teri Dillagi | slot=09:00 IST | test=False | upload=True | publish_now=False | vertical_reel=True ==\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 150\n   Kaisi Teri Dillagi | Full Episode 133 | 7 Dec 2026 | New Show | Dangal TV | https://www.youtube.com/watch?v=ms3k8Y91Vtg\n  source episode/date: 133 / 7 Dec 2026; two-day target: 135 / 09 Dec 2026\n2/7 Gemini watches the episode\n  failed -> gemini-flash-latest 503\n  failed -> gemini-3.8-flash 503\n  failed -> gemini-3.7-flash 503\n  failed -> gemini-3.6-flash 429\n  failed -> gemini-3.5-flash 503\n  failed -> gemini-2.5-flash 404\n  analysed with gemini-flash-lite-latest\n  source thumbnail described with gemini-flash-lite-latest\nUNHANDLED ERROR:\n Traceback (most recent call last):\n  File \"/home/runner/work/serial-recap-bot/serial-recap-bot/recap/main.py\", line 174, in <module>\n    scenes = [s for s in data.get(\"scenes\", []) if s.get(\"narration\")]\n                         ^^^^^^^^\nAttributeError: 'list' object has no attribute 'get'\n\n"
 }
