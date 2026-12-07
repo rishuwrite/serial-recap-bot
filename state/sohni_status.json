@@ -1,16 +1,16 @@
 {
   "show": "sohni",
-  "status": "no_new_episode",
-  "date_ist": "2026-12-07",
-  "timestamp_ist": "2026-12-07 00:07:15 IST",
-  "source_video_id": "",
-  "source_episode": "",
-  "target_episode": "",
-  "youtube_video_id": "",
-  "facebook_video_id": "",
+  "status": "success",
+  "date_ist": "2026-12-08",
+  "timestamp_ist": "2026-12-08 00:28:00 IST",
+  "source_video_id": "GlSDmGa-3yo",
+  "source_episode": "55",
+  "target_episode": "57",
+  "youtube_video_id": "rSew6dcEKj8",
+  "facebook_video_id": "2255522465376128",
   "instagram_media_id": "",
-  "gdrive_file_id": "",
-  "scheduled_slot_ist": "",
+  "gdrive_file_id": "1gWr2ih_fle0EUsuvsk4OCmItl7mrzZMi",
+  "scheduled_slot_ist": "2026-12-08 11:00 AM IST",
   "error": "",
-  "log_tail": "== Sohni Aur Nahi Koi Honi | slot=11:00 IST | test=False | upload=True | publish_now=False | vertical_reel=True ==\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 150\n   no new unseen full episode for this show right now\n"
+  "log_tail": ""
 }
