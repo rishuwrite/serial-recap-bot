@@ -1,16 +1,16 @@
 {
   "show": "sohni",
-  "status": "failed",
-  "date_ist": "2026-12-11",
-  "timestamp_ist": "2026-12-11 00:26:37 IST",
-  "source_video_id": "EO3HDLdIysg",
-  "source_episode": "58",
-  "target_episode": "60",
-  "youtube_video_id": "",
-  "facebook_video_id": "",
+  "status": "success",
+  "date_ist": "2026-12-12",
+  "timestamp_ist": "2026-12-12 00:21:31 IST",
+  "source_video_id": "G9Fc0JOOjgA",
+  "source_episode": "59",
+  "target_episode": "61",
+  "youtube_video_id": "MFD5t1MvmWs",
+  "facebook_video_id": "2171052953770895",
   "instagram_media_id": "",
-  "gdrive_file_id": "",
-  "scheduled_slot_ist": "",
-  "error": "All voice engines failed",
-  "log_tail": "== Sohni Aur Nahi Koi Honi | slot=11:00 IST | test=False | upload=True | publish_now=False | vertical_reel=True ==\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 150\n   Sohni - Aur Nahi Koi Honi | 10 Dec 2026 | Full Episode 58 | Dangal TV Channel | https://www.youtube.com/watch?v=EO3HDLdIysg\n  source episode/date: 58 / 10 Dec 2026; two-day target: 60 / 12 Dec 2026\n2/7 Gemini watches the episode\n  failed -> gemini-flash-latest 429\n  failed -> gemini-3.8-flash 429\n  failed -> gemini-3.7-flash 429\n  failed -> gemini-3.6-flash 503\n  failed -> gemini-3.5-flash 429\n  failed -> gemini-2.5-flash 404\n  analysed with gemini-flash-lite-latest\n  source thumbnail described with gemini-flash-lite-latest\n3/7 voice\n  edge-tts (hi-IN-SwaraNeural) failed on s6; switching engine for the whole video\n  edge-tts (hi-IN-MadhurNeural) failed on s6; switching engine for the whole video\n    _gtts try 1/3: AssertionError: No text to speak\n    _gtts try 2/3: AssertionError: No text to speak\n    _gtts try 3/3: AssertionError: No text to speak\n  gtts failed on s6; switching engine for the whole video\nFAILED: All voice engines failed\n"
+  "gdrive_file_id": "1fhY1tA42TORzFmpFJUwu7yn-twDEhr5c",
+  "scheduled_slot_ist": "2026-12-12 11:00 AM IST",
+  "error": "",
+  "log_tail": ""
 }
