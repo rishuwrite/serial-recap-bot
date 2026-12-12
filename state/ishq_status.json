@@ -1,17 +1,16 @@
 {
   "show": "ishq",
   "status": "success",
-  "date_ist": "2026-12-12",
-  "timestamp_ist": "2026-12-12 00:20:46 IST",
-  "source_video_id": "etFNCzeXSJU",
-  "source_episode": "275",
-  "target_episode": "277",
-  "youtube_video_id": "EF8rSYYuokA",
-  "facebook_video_id": "1195889940053938",
-  "instagram_media_id": "18136201732692075",
-  "gdrive_file_id": "1EiaY6YUbJy2UC7h_pyKXt_wZxt5wJMHq",
-  "scheduled_slot_ist": "2026-12-12 04:00 PM IST",
+  "date_ist": "2026-12-13",
+  "timestamp_ist": "2026-12-13 00:17:00 IST",
+  "source_video_id": "sDWqBGbMSLc",
+  "source_episode": "276",
+  "target_episode": "278",
+  "youtube_video_id": "U7OJCwhIzNk",
+  "facebook_video_id": "1701883294918683",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1QUMeyY3ItpDmoCNYkCUTH9unUMgfSLpE",
+  "scheduled_slot_ist": "2026-12-13 04:00 PM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
