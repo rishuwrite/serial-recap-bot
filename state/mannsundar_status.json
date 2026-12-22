@@ -1,17 +1,16 @@
 {
   "show": "mannsundar",
   "status": "success",
-  "date_ist": "2026-12-22",
-  "timestamp_ist": "2026-12-22 00:25:45 IST",
-  "source_video_id": "vPJpX28qrWM",
-  "source_episode": "1825",
-  "target_episode": "1827",
-  "youtube_video_id": "8H2c-g2-8tA",
-  "facebook_video_id": "1431180648843034",
-  "instagram_media_id": "18137988994756508",
-  "gdrive_file_id": "1a5Ahu4Jy8q_gUOi7BQGZDyvT02bLcqYo",
-  "scheduled_slot_ist": "2026-12-22 01:00 PM IST",
+  "date_ist": "2026-12-23",
+  "timestamp_ist": "2026-12-23 00:22:10 IST",
+  "source_video_id": "drIDZt8X5eQ",
+  "source_episode": "1826",
+  "target_episode": "1828",
+  "youtube_video_id": "RQ4Yj37ZTXk",
+  "facebook_video_id": "1506249275044560",
+  "instagram_media_id": "",
+  "gdrive_file_id": "16xyCzbxOqLI1qQLrRUUy4gUKzyT_BvNO",
+  "scheduled_slot_ist": "2026-12-23 01:00 PM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
