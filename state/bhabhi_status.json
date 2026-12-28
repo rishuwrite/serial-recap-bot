@@ -1,16 +1,16 @@
 {
   "show": "bhabhi",
-  "status": "no_new_episode",
-  "date_ist": "2026-12-28",
-  "timestamp_ist": "2026-12-28 00:07:12 IST",
-  "source_video_id": "",
-  "source_episode": "",
-  "target_episode": "",
-  "youtube_video_id": "",
-  "facebook_video_id": "",
+  "status": "success",
+  "date_ist": "2026-12-29",
+  "timestamp_ist": "2026-12-29 00:36:41 IST",
+  "source_video_id": "vHgqEVpZuw4",
+  "source_episode": "103",
+  "target_episode": "105",
+  "youtube_video_id": "tLySR0O6-UM",
+  "facebook_video_id": "2232106714397770",
   "instagram_media_id": "",
-  "gdrive_file_id": "",
-  "scheduled_slot_ist": "",
+  "gdrive_file_id": "18aAU-u2sw0V5c8dmedkeDYp7NTwItKDF",
+  "scheduled_slot_ist": "2026-12-29 10:00 AM IST",
   "error": "",
-  "log_tail": "== Hamari Bhabhi Number 1 | slot=10:00 IST | test=False | upload=True | publish_now=False | vertical_reel=True ==\n1/7 find episode\n   uploads via RSS: 15\n   total uploads scanned (RSS + OAuth/API): 150\n   no new unseen full episode for this show right now\n"
+  "log_tail": ""
 }
