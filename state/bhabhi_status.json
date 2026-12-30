@@ -1,17 +1,16 @@
 {
   "show": "bhabhi",
   "status": "success",
-  "date_ist": "2026-12-30",
-  "timestamp_ist": "2026-12-30 00:18:48 IST",
-  "source_video_id": "8tL8YvMn7Cc",
-  "source_episode": "104",
-  "target_episode": "106",
-  "youtube_video_id": "rq3AR1E33vU",
-  "facebook_video_id": "1194982136637675",
-  "instagram_media_id": "17972532504205521",
-  "gdrive_file_id": "1vSRVMyEkqTTUewK7K4tZhenC-nQ9xiKh",
-  "scheduled_slot_ist": "2026-12-30 10:00 AM IST",
+  "date_ist": "2026-12-31",
+  "timestamp_ist": "2026-12-31 05:09:54 IST",
+  "source_video_id": "rRkG5iGN9bw",
+  "source_episode": "105",
+  "target_episode": "107",
+  "youtube_video_id": "fSh2q32MQqY",
+  "facebook_video_id": "2198265660897508",
+  "instagram_media_id": "",
+  "gdrive_file_id": "1vB4Gw7esrDbO5B_3-P0hflvnuqxpB7Sr",
+  "scheduled_slot_ist": "2026-12-31 10:00 AM IST",
   "error": "",
-  "log_tail": "",
-  "ig_published": true
+  "log_tail": ""
 }
