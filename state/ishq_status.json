@@ -1,16 +1,16 @@
 {
   "show": "ishq",
-  "status": "failed",
-  "date_ist": "2027-01-01",
-  "timestamp_ist": "2027-01-01 00:58:27 IST",
-  "source_video_id": "XUb4kI23dFI",
-  "source_episode": "292",
-  "target_episode": "294",
-  "youtube_video_id": "",
-  "facebook_video_id": "",
+  "status": "success",
+  "date_ist": "2027-01-02",
+  "timestamp_ist": "2027-01-02 00:21:08 IST",
+  "source_video_id": "mw3bNmsTsag",
+  "source_episode": "293",
+  "target_episode": "295",
+  "youtube_video_id": "yaUn3NRCvmY",
+  "facebook_video_id": "1743918357332672",
   "instagram_media_id": "",
-  "gdrive_file_id": "",
-  "scheduled_slot_ist": "",
-  "error": "YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n",
-  "log_tail": "    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n    image ok via deepai (try 1)\n5/7 render (landscape 16:9 + vertical 9:16 Reel)\n   hook: 7s\n   s0: 9s\n   s1: 9s\n   s2: 7s\n   s3: 8s\n   s4: 9s\n   s5: 8s\n   s6: 8s\n   s7: 8s\n   s8: 9s\n   s9: 8s\n   s10: 7s\n   s11: 8s\n   cliff: 7s\n   pred: 17s\n   outro: 10s\n   music: automatic background music (shock) -> auto_ambient_shock.m4a\n   vertical Reel rendered -> ishq_XUb4kI23dFI_reel.mp4 (capped at <= 180s)\n6/7 thumbnail + metadata\n    thumbnail art ok via deepai (try 1)\n   title: Ishq Junooni Ep 294 (02 Jan) | परसों की कहानी + अनुमान | स्रोत Ep 292 रिकैप | 19 tags\n7/7 upload & schedule (YouTube + Facebook + Google Drive + Instagram)\n   schedule mode: scheduled for 2027-01-01 04:00 PM IST (10:30 UTC)\nFAILED: YouTube upload init failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reason\": \"uploadLimitExceeded\"\n      }\n    ]\n  }\n}\n\n"
+  "gdrive_file_id": "1islLLbrUxbTHPNfzK_pV6FCJFYKsT2Mt",
+  "scheduled_slot_ist": "2027-01-02 04:00 PM IST",
+  "error": "",
+  "log_tail": ""
 }
